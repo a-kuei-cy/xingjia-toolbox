@@ -1,5 +1,5 @@
 // 興嘉百寶箱 Service Worker：更新網站內容時，把 VERSION 改一個數字
-const VERSION = 'xjbox-v13';
+const VERSION = 'xjbox-v14';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'vendor/qrcode.min.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png'];
 
