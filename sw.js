@@ -1,7 +1,6 @@
 // 興嘉百寶箱 Service Worker：更新網站內容時，把 VERSION 改一個數字
-const VERSION = 'xjbox-v14';
-const CORE = ['./', 'index.html', 'manifest.webmanifest', 'vendor/qrcode.min.js',
-  'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png'];
+const VERSION = 'xjbox-v15';
+const CORE = ['./', 'index.html', 'manifest.webmanifest', 'vendor/qrcode.min.js'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
